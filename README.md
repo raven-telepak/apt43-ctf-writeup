@@ -1,6 +1,6 @@
 # APT43 (Kimsuky) CTF Writeup - Cybertrust MA Spring 2026
 
-**1st place** finish at the Cybertrust Massachusetts Spring 2026 CTF (powered by Immersive Labs), competing against teams from 6 Massachusetts colleges and universities.
+**1st place** finish at the Cybertrust Massachusetts Spring 2026 CTF (powered by Immersive Labs), competing against 14 teams across other Massachusetts colleges and universities.
 
 This repository contains a full technical writeup of the Cyber Range Exercise (CRE), in which our team investigated a simulated APT43 (Kimsuky) intrusion against a fictional organization called Bartertown Group. The scenario covered the full attack lifecycle from initial access through exfiltration, and required identifying indicators of compromise across Sysmon and Windows event logs using Elastic/Kibana.
 
